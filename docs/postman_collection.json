@@ -1,0 +1,27 @@
+{
+  "info": {
+    "name": "Eterna Order Execution",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Execute Market Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/orders/execute",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "orders", "execute"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"wallet\": \"YourWalletPubkey\",\n  \"baseMint\": \"BaseMint\",\n  \"quoteMint\": \"QuoteMint\",\n  \"amount\": 10,\n  \"side\": \"buy\",\n  \"slippageBps\": 50\n}"
+        }
+      },
+      "response": []
+    }
+  ]
+}
